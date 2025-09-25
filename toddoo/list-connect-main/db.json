@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "login": "admin",
+      "password": "admin123"
+    }
+  ],
+  "todos": []
+}
